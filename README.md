@@ -2,7 +2,7 @@
 - This fork specifically was made to provide a version that supports VS 2022. It does not support any of the prior versions and it does not add any new functionality. 
 - You can either build this using VS 2019, VS 2022 or download the VSIX package from the [Releases Page](https://github.com/dragnilar/VS-ColorThemes/releases).
 - I most likely will not try to merge this back into the original branch since Microsoft seems to have officially abandoned it. 
-- 
+- This is archived as of 12/17/2026 since I do not use VS2026 anymore. You are free to fork this and do whatever you wish with it though.
 
 ## Using this Extension
 
